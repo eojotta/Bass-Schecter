@@ -1,0 +1,137 @@
+/* ======== RESET ======== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  body {
+    background-color: #1E1E1E;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* ======== HEADER ======== */
+  header {
+    width: 100%;
+    padding: 20px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  header .logo {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #F5B800;
+  }
+  
+  header nav a {
+    color: #fff;
+    margin-left: 40px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: 2.5s;
+    text-decoration: underline;
+  }
+  
+  header nav a:hover {
+    color: #F5B800;
+  }
+  
+  /* ======== MAIN ======== */
+  main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 80px;
+    flex: 1;
+  }
+  
+  .content h2 {
+    color: #F5B800;
+    font-size: 4rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  
+  .content h1 {
+    font-size: 5rem;
+    margin-top: 10px;
+    font-weight: 700;
+    text-decoration: underline;
+  }
+  
+  .content h1 span {
+    color: #fff;
+    font-size: 3.5rem;
+    text-decoration: underline;
+  }
+  
+  .price {
+    color: #F5B800;
+    font-size: 2.5rem;
+    margin: 30px 0;
+  }
+  
+  .add-cart {
+    background-color: #F5B800;
+    border: none;
+    padding: 12px 30px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 8px;
+  }
+  
+  .add-cart:hover {
+    background-color: #d9a600;
+  }
+  
+  .social  {
+    margin-top: 40px;
+    height: 50px;
+    width: 50px;
+    display: flex;
+  }
+  
+  .social a {
+    color: #F5B800;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 1.5rem;
+    transition: 0.3s;
+  }
+  
+  .social a:hover {
+    color: #fff;
+  }
+  
+  /* ======== IMAGEM ======== */
+  .image img {
+    width: 350px;
+    max-width: 100%;
+    filter: drop-shadow(0 0 20px rgba(0,0,0,0.6));
+  }
+  
+  /* ======== FOOTER ======== */
+  footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    color: #888;
+  }
+  
+  /*========= DETALHES ======= */
+  .detalhes {
+    text-align: center;
+    max-width: 800px;
+    margin: 40px auto;
+    color: #fff;
+    font-size: 1.2rem;
+    line-height: 1.6; 
+
+  }
